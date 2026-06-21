@@ -33,7 +33,7 @@ Exploratory time-series analysis of the [Ukrainian air raid sirens dataset](http
 
 ```bash
 pip install -r requirements.txt
-python analysis.py
+python3 analysis.py
 ```
 
 The script fetches the dataset directly from GitHub (or uses a local `data.csv` if

@@ -56,7 +56,7 @@ def load_and_clean() -> pd.DataFrame:
 def plot_monthly(df: pd.DataFrame) -> None:
     """1. Alerts per month — the core time series, with a 3-month rolling mean."""
     monthly = (
-        df.set_index("started_at")
+        df.set_index("started_local")
         .resample("ME")
         .size()
         .rename("alerts")
